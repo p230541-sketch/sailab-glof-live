@@ -1,0 +1,46 @@
+2026-12-03 19:15:42,555 INFO run_once: mode: scheduled/normal, data dir: /home/runner/work/sailab-glof-live/sailab-glof-live/data/scenes
+2026-12-03 19:15:42,556 INFO run_once: lakes with no stored scenes start after 2022-12-31
+2026-12-03 19:15:42,707 INFO sailab.pipeline: run 42 started
+2026-12-03 19:15:43,461 INFO sailab.pipeline: signed in to Earth Engine as sailab-ee@sailab-glof.iam.gserviceaccount.com
+2026-12-03 19:15:44,273 INFO sailab.pipeline: KRB: 1 scenes listed after 2026-11-29
+2026-12-03 19:15:44,274 INFO sailab.pipeline: KRB 20261130T055209_20261130T055210_T43SCA: already recorded, skipped
+2026-12-03 19:15:44,466 INFO sailab.pipeline: KRB: 1 radar scenes listed after 2026-11-21
+2026-12-03 19:15:44,704 INFO sailab.pipeline: KRB S1D_IW_GRDH_1SDV_20261122T010541_20261122T010606_005573_00AAC8_2AE0: already recorded, skipped
+2026-12-03 19:15:46,639 INFO sailab.pipeline: ATS: 1 scenes listed after 2026-11-29
+2026-12-03 19:15:46,640 INFO sailab.pipeline: ATS 20261130T055209_20261130T055210_T43SCA: already recorded, skipped
+2026-12-03 19:15:46,781 INFO sailab.pipeline: ATS: 1 radar scenes listed after 2026-11-21
+2026-12-03 19:15:46,847 INFO sailab.pipeline: ATS S1D_IW_GRDH_1SDV_20261122T010541_20261122T010606_005573_00AAC8_2AE0: already recorded, skipped
+2026-12-03 19:15:47,963 INFO sailab.pipeline: SHP: 1 scenes listed after 2026-11-29
+2026-12-03 19:15:47,964 INFO sailab.pipeline: SHP 20261130T055209_20261130T055210_T43SDA: already recorded, skipped
+2026-12-03 19:15:48,134 INFO sailab.pipeline: SHP: 1 radar scenes listed after 2026-11-27
+2026-12-03 19:15:49,342 INFO sailab.pipeline: SHP: DEM downloaded to /home/runner/work/sailab-glof-live/sailab-glof-live/data/dem/SHP_dem.tif sha256=68c68cb2695e5dbc5d6193995c84684ca1cd583542830329c76525207e855a85
+2026-12-03 19:15:49,599 INFO sailab.pipeline: SHP S1D_IW_GRDH_1SDV_20261128T125647_20261128T125712_005668_00AE19_9D46: already recorded, skipped
+2026-12-03 19:15:50,877 INFO sailab.pipeline: KHD: 1 scenes listed after 2026-12-01
+2026-12-03 19:15:50,879 INFO sailab.pipeline: KHD 20261202T054211_20261202T054210_T43SEA: already recorded, skipped
+2026-12-03 19:15:51,142 INFO sailab.pipeline: KHD: 1 radar scenes listed after 2026-11-28
+2026-12-03 19:15:52,261 INFO sailab.pipeline: KHD: DEM downloaded to /home/runner/work/sailab-glof-live/sailab-glof-live/data/dem/KHD_dem.tif sha256=0e8d54e5eee6b8d4a9fb24453e88e7ec56d6bb1fb2093e81f8ebe5261d16cd24
+2026-12-03 19:15:52,515 INFO sailab.pipeline: KHD S1D_IW_GRDH_1SDV_20261129T005737_20261129T005802_005675_00AE59_6102: already recorded, skipped
+2026-12-03 19:15:53,390 INFO sailab.pipeline: BDS: 1 scenes listed after 2026-11-29
+2026-12-03 19:15:53,391 INFO sailab.pipeline: BDS 20261130T055209_20261130T055210_T43SDA: already recorded, skipped
+2026-12-03 19:15:53,595 INFO sailab.pipeline: BDS: 1 radar scenes listed after 2026-11-27
+2026-12-03 19:15:54,694 INFO sailab.pipeline: BDS: DEM downloaded to /home/runner/work/sailab-glof-live/sailab-glof-live/data/dem/BDS_dem.tif sha256=4185569575b5c714e523b575029642f4e0ac203616dd803f231ba9ea2b287bad
+2026-12-03 19:15:54,951 INFO sailab.pipeline: BDS S1D_IW_GRDH_1SDV_20261128T125647_20261128T125712_005668_00AE19_9D46: already recorded, skipped
+2026-12-03 19:15:58,773 INFO sailab.pipeline: CHJ: 2 scenes listed after 2026-11-29
+2026-12-03 19:15:58,775 INFO sailab.pipeline: CHJ 20261130T055209_20261130T055210_T43SDA: already recorded, skipped
+2026-12-03 19:15:58,776 INFO sailab.pipeline: CHJ 20261130T055209_20261130T055210_T43SCA: already recorded, skipped
+2026-12-03 19:15:58,949 INFO sailab.pipeline: CHJ: 1 radar scenes listed after 2026-11-27
+2026-12-03 19:16:00,197 INFO sailab.pipeline: CHJ: DEM downloaded to /home/runner/work/sailab-glof-live/sailab-glof-live/data/dem/CHJ_dem.tif sha256=bf180682f9941e8cfca093f08adf12df7e99c8df4a75fef7bdbf2160e7162a30
+2026-12-03 19:16:00,453 INFO sailab.pipeline: CHJ S1D_IW_GRDH_1SDV_20261128T125647_20261128T125712_005668_00AE19_9D46: already recorded, skipped
+2026-12-03 19:16:01,303 INFO sailab.pipeline: PSU: 1 scenes listed after 2026-11-29
+2026-12-03 19:16:01,304 INFO sailab.pipeline: PSU 20261130T055209_20261130T055210_T43SDA: already recorded, skipped
+2026-12-03 19:16:01,391 INFO sailab.pipeline: PSU: 1 radar scenes listed after 2026-11-28
+2026-12-03 19:16:02,526 INFO sailab.pipeline: PSU: DEM downloaded to /home/runner/work/sailab-glof-live/sailab-glof-live/data/dem/PSU_dem.tif sha256=c7bb5b68d9c193be5a4c9afe4d80170c89567d833c592c992903a772df8afc23
+2026-12-03 19:16:02,779 INFO sailab.pipeline: PSU S1D_IW_GRDH_1SDV_20261129T005737_20261129T005802_005675_00AE59_6102: already recorded, skipped
+2026-12-03 19:16:04,318 INFO sailab.pipeline: RSH: 1 scenes listed after 2026-12-01
+2026-12-03 19:16:04,319 INFO sailab.pipeline: RSH 20261202T054211_20261202T054210_T43SDA: already recorded, skipped
+2026-12-03 19:16:04,484 INFO sailab.pipeline: RSH: 1 radar scenes listed after 2026-11-28
+2026-12-03 19:16:05,381 INFO sailab.pipeline: RSH: DEM downloaded to /home/runner/work/sailab-glof-live/sailab-glof-live/data/dem/RSH_dem.tif sha256=578c58f72857cafadeefa95481cc1bb56cf66c7a4833311009572cfcf8db1e4e
+2026-12-03 19:16:05,632 INFO sailab.pipeline: RSH S1D_IW_GRDH_1SDV_20261129T005737_20261129T005802_005675_00AE59_6102: already recorded, skipped
+2026-12-03 19:16:05,634 INFO sailab.pipeline: run 42 finished: RunResult(run_id=42, lakes_processed=8, scenes_recorded=0, scenes_downloaded=0, measurements=0, risk_scores=0, errors=None, notes=[])
+2026-12-03 19:16:05,634 INFO run_once: summary: run_id=42 lakes=8 scenes_recorded=0 downloaded=0 measurements=0 risk_scores=0
+2026-12-03 19:16:05,634 INFO run_once: run OK
