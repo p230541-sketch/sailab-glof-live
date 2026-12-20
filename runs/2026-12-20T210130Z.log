@@ -1,0 +1,56 @@
+2026-12-20 21:01:30,248 INFO run_once: mode: scheduled/normal, data dir: /home/runner/work/sailab-glof-live/sailab-glof-live/data/scenes
+2026-12-20 21:01:30,249 INFO run_once: lakes with no stored scenes start after 2022-12-31
+2026-12-20 21:01:30,448 INFO sailab.pipeline: run 59 started
+2026-12-20 21:01:31,400 INFO sailab.pipeline: signed in to Earth Engine as sailab-ee@sailab-glof.iam.gserviceaccount.com
+2026-12-20 21:01:33,095 INFO sailab.pipeline: KRB: 2 scenes listed after 2026-12-14
+2026-12-20 21:01:33,096 INFO sailab.pipeline: KRB 20261215T055241_20261215T055239_T43SCA: already recorded, skipped
+2026-12-20 21:01:33,099 INFO sailab.pipeline: KRB 20261220T055249_20261220T055245_T43SCA: lake cloud 100.0% > 10.0% limit: too cloudy for optical, recorded but not downloaded (radar passes are listed separately)
+2026-12-20 21:01:33,433 INFO sailab.pipeline: KRB: 1 radar scenes listed after 2026-12-15
+2026-12-20 21:01:33,749 INFO sailab.pipeline: KRB S1D_IW_GRDH_1SDV_20261216T010540_20261216T010605_005923_00B6E6_7833: already recorded, skipped
+2026-12-20 21:01:34,994 INFO sailab.pipeline: ATS: 2 scenes listed after 2026-12-14
+2026-12-20 21:01:34,995 INFO sailab.pipeline: ATS 20261215T055241_20261215T055239_T43SCA: already recorded, skipped
+2026-12-20 21:01:34,998 INFO sailab.pipeline: ATS 20261220T055249_20261220T055245_T43SCA: lake cloud 100.0% > 10.0% limit: too cloudy for optical, recorded but not downloaded (radar passes are listed separately)
+2026-12-20 21:01:35,325 INFO sailab.pipeline: ATS: 1 radar scenes listed after 2026-12-15
+2026-12-20 21:01:35,418 INFO sailab.pipeline: ATS S1D_IW_GRDH_1SDV_20261216T010540_20261216T010605_005923_00B6E6_7833: already recorded, skipped
+2026-12-20 21:01:37,321 INFO sailab.pipeline: SHP: 2 scenes listed after 2026-12-14
+2026-12-20 21:01:37,323 INFO sailab.pipeline: SHP 20261215T055241_20261215T055239_T43SDA: already recorded, skipped
+2026-12-20 21:01:37,326 INFO sailab.pipeline: SHP 20261220T055249_20261220T055245_T43SDA: lake cloud 100.0% > 10.0% limit: too cloudy for optical, recorded but not downloaded (radar passes are listed separately)
+2026-12-20 21:01:37,546 INFO sailab.pipeline: SHP: 2 radar scenes listed after 2026-12-15
+2026-12-20 21:01:38,840 INFO sailab.pipeline: SHP: DEM downloaded to /home/runner/work/sailab-glof-live/sailab-glof-live/data/dem/SHP_dem.tif sha256=68c68cb2695e5dbc5d6193995c84684ca1cd583542830329c76525207e855a85
+2026-12-20 21:01:39,188 INFO sailab.pipeline: SHP S1D_IW_GRDH_1SDV_20261216T010540_20261216T010605_005923_00B6E6_7833: already recorded, skipped
+2026-12-20 21:01:39,189 INFO sailab.pipeline: SHP S1D_IW_GRDH_1SDV_20261216T010605_20261216T010630_005923_00B6E6_AB78: already recorded, skipped
+2026-12-20 21:01:40,446 INFO sailab.pipeline: KHD: 2 scenes listed after 2026-12-16
+2026-12-20 21:01:40,447 INFO sailab.pipeline: KHD 20261217T054239_20261217T054805_T43SEA: already recorded, skipped
+2026-12-20 21:01:40,450 INFO sailab.pipeline: KHD 20261220T055249_20261220T055245_T43SEA: lake cloud 100.0% > 10.0% limit: too cloudy for optical, recorded but not downloaded (radar passes are listed separately)
+2026-12-20 21:01:40,730 INFO sailab.pipeline: KHD: 1 radar scenes listed after 2026-12-10
+2026-12-20 21:01:41,702 INFO sailab.pipeline: KHD: DEM downloaded to /home/runner/work/sailab-glof-live/sailab-glof-live/data/dem/KHD_dem.tif sha256=0e8d54e5eee6b8d4a9fb24453e88e7ec56d6bb1fb2093e81f8ebe5261d16cd24
+2026-12-20 21:01:42,041 INFO sailab.pipeline: KHD S1D_IW_GRDH_1SDV_20261211T005736_20261211T005801_005850_00B46D_55E6: already recorded, skipped
+2026-12-20 21:01:43,312 INFO sailab.pipeline: BDS: 2 scenes listed after 2026-12-14
+2026-12-20 21:01:43,314 INFO sailab.pipeline: BDS 20261215T055241_20261215T055239_T43SDA: already recorded, skipped
+2026-12-20 21:01:43,317 INFO sailab.pipeline: BDS 20261220T055249_20261220T055245_T43SDA: lake cloud 100.0% > 10.0% limit: too cloudy for optical, recorded but not downloaded (radar passes are listed separately)
+2026-12-20 21:01:43,623 INFO sailab.pipeline: BDS: 1 radar scenes listed after 2026-12-15
+2026-12-20 21:01:44,812 INFO sailab.pipeline: BDS: DEM downloaded to /home/runner/work/sailab-glof-live/sailab-glof-live/data/dem/BDS_dem.tif sha256=4185569575b5c714e523b575029642f4e0ac203616dd803f231ba9ea2b287bad
+2026-12-20 21:01:45,158 INFO sailab.pipeline: BDS S1D_IW_GRDH_1SDV_20261216T010540_20261216T010605_005923_00B6E6_7833: already recorded, skipped
+2026-12-20 21:01:47,019 INFO sailab.pipeline: CHJ: 4 scenes listed after 2026-12-14
+2026-12-20 21:01:47,020 INFO sailab.pipeline: CHJ 20261215T055241_20261215T055239_T43SDA: already recorded, skipped
+2026-12-20 21:01:47,022 INFO sailab.pipeline: CHJ 20261215T055241_20261215T055239_T43SCA: already recorded, skipped
+2026-12-20 21:01:47,024 INFO sailab.pipeline: CHJ 20261220T055249_20261220T055245_T43SDA: lake cloud 100.0% > 10.0% limit: too cloudy for optical, recorded but not downloaded (radar passes are listed separately)
+2026-12-20 21:01:47,026 INFO sailab.pipeline: CHJ 20261220T055249_20261220T055245_T43SCA: lake cloud 100.0% > 10.0% limit: too cloudy for optical, recorded but not downloaded (radar passes are listed separately)
+2026-12-20 21:01:47,314 INFO sailab.pipeline: CHJ: 1 radar scenes listed after 2026-12-15
+2026-12-20 21:01:48,390 INFO sailab.pipeline: CHJ: DEM downloaded to /home/runner/work/sailab-glof-live/sailab-glof-live/data/dem/CHJ_dem.tif sha256=bf180682f9941e8cfca093f08adf12df7e99c8df4a75fef7bdbf2160e7162a30
+2026-12-20 21:01:48,734 INFO sailab.pipeline: CHJ S1D_IW_GRDH_1SDV_20261216T010540_20261216T010605_005923_00B6E6_7833: already recorded, skipped
+2026-12-20 21:01:49,766 INFO sailab.pipeline: PSU: 2 scenes listed after 2026-12-14
+2026-12-20 21:01:49,767 INFO sailab.pipeline: PSU 20261215T055241_20261215T055239_T43SDA: already recorded, skipped
+2026-12-20 21:01:49,769 INFO sailab.pipeline: PSU 20261220T055249_20261220T055245_T43SDA: lake cloud 100.0% > 10.0% limit: too cloudy for optical, recorded but not downloaded (radar passes are listed separately)
+2026-12-20 21:01:50,035 INFO sailab.pipeline: PSU: 1 radar scenes listed after 2026-12-15
+2026-12-20 21:01:51,037 INFO sailab.pipeline: PSU: DEM downloaded to /home/runner/work/sailab-glof-live/sailab-glof-live/data/dem/PSU_dem.tif sha256=c7bb5b68d9c193be5a4c9afe4d80170c89567d833c592c992903a772df8afc23
+2026-12-20 21:01:51,377 INFO sailab.pipeline: PSU S1D_IW_GRDH_1SDV_20261216T010540_20261216T010605_005923_00B6E6_7833: already recorded, skipped
+2026-12-20 21:01:52,685 INFO sailab.pipeline: RSH: 2 scenes listed after 2026-12-16
+2026-12-20 21:01:52,686 INFO sailab.pipeline: RSH 20261217T054239_20261217T054805_T43SDA: already recorded, skipped
+2026-12-20 21:01:52,689 INFO sailab.pipeline: RSH 20261220T055249_20261220T055245_T43SDA: lake cloud 100.0% > 10.0% limit: too cloudy for optical, recorded but not downloaded (radar passes are listed separately)
+2026-12-20 21:01:52,836 INFO sailab.pipeline: RSH: 1 radar scenes listed after 2026-12-15
+2026-12-20 21:01:54,221 INFO sailab.pipeline: RSH: DEM downloaded to /home/runner/work/sailab-glof-live/sailab-glof-live/data/dem/RSH_dem.tif sha256=578c58f72857cafadeefa95481cc1bb56cf66c7a4833311009572cfcf8db1e4e
+2026-12-20 21:01:54,560 INFO sailab.pipeline: RSH S1D_IW_GRDH_1SDV_20261216T010605_20261216T010630_005923_00B6E6_AB78: already recorded, skipped
+2026-12-20 21:01:54,563 INFO sailab.pipeline: run 59 finished: RunResult(run_id=59, lakes_processed=8, scenes_recorded=9, scenes_downloaded=0, measurements=0, risk_scores=0, errors=None, notes=[])
+2026-12-20 21:01:54,563 INFO run_once: summary: run_id=59 lakes=8 scenes_recorded=9 downloaded=0 measurements=0 risk_scores=0
+2026-12-20 21:01:54,563 INFO run_once: run OK
